@@ -1,0 +1,123 @@
+
+
+**Prompt**
+
+> Create a **fully responsive, animated HTML and CSS website** for **MAFINA B.V.** ([www.mafinabv.com](http://www.mafinabv.com)), a Rotterdam-based company.
+> The design should look **modern, corporate, and premium**, with **smooth animations** for text, images, buttons, and navigation elements.
+> Include **hamburger menu animation** for mobile with a slide-in menu effect.
+>
+> **Company Information:**
+>
+> * **Company Name:** MAFINA B.V.
+> * **Domain:** [www.mafinabv.com](http://www.mafinabv.com)
+> * **Emails:** [terminals@mafinabv.com](mailto:terminals@mafinabv.com), [international@mafinabv.com](mailto:international@mafinabv.com)
+> * **Rotterdam Headquarters – The Netherlands:** Neckarweg 9, 3198 LJ Europoort, Rotterdam
+> * **Address:** Prinses Catharina-Amaliastraat 5, 2496 ZT Den Haag, Netherlands
+> * **Phone:** +1 100 444 8819
+>
+> **Navigation Menu Structure (multi-level dropdowns)**:
+>
+> 1. **Home**
+> 2. **About ** 
+>sub menu 
+>    * Our Story
+>    * What We Do
+>    * Our Leadership
+>    * Our Shareholders
+>    * Our People
+> 3. **Our Terminals**
+>submenu 
+>    * Terminal Network
+>    * Customer Service
+> 4. **Energy Transition** (links to multiple pages)
+> 5. **Responsibility**
+>submenu 
+>    * Health, Safety & Environment
+>    * Sustainability
+> 6. **Careers**
+>submenu 
+>    * Matching Ambitions
+>    * Join Us
+> 7. **News**
+> 8. **Contact Us**
+>
+> **Footer:**
+>
+> * Company info & contact details
+> * Copyright section with the following links:
+>
+>   * Legal Disclaimer
+>   * Privacy Policy
+>   * Cookie Policy
+>
+> **Design Requirements:**
+>
+> * **Colors:** Use the provided color palette below, plus complementary shades for contrast.
+>
+> ```css
+> :root {
+>     --black: #000000;
+>     --cyan-bluish-gray: #abb8c3;
+>     --white: #ffffff;
+>     --pale-pink: #f78da7;
+>     --vivid-red: #cf2e2e;
+>     --luminous-vivid-orange: #ff6900;
+>     --luminous-vivid-amber: #fcb900;
+>     --light-green-cyan: #7bdcb5;
+>     --vivid-green-cyan: #00d084;
+>     --pale-cyan-blue: #8ed1fc;
+>     --vivid-cyan-blue: #0693e3;
+>     --vivid-purple: #9b51e0;
+>     --gradient-vivid-cyan-blue-to-purple: linear-gradient(135deg, rgba(6, 147, 227, 1) 0%, rgb(155, 81, 224) 100%);
+>     --gradient-orange-to-red: linear-gradient(135deg, rgba(255, 105, 0, 1) 0%, rgb(207, 46, 46) 100%);
+>     --gradient-cool-to-warm: linear-gradient(135deg, rgb(74, 234, 220) 0%, rgb(151, 120, 209) 20%, rgb(207, 42, 186) 40%, rgb(238, 44, 130) 60%, rgb(251, 105, 98) 80%, rgb(254, 248, 76) 100%);
+>     --shadow-deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+> }
+> ```
+>
+> * **Animations:**
+>
+>   * **Text animations:** fade-in, slide-in, and typewriter effect for headings.
+>   * **Image animations:** smooth zoom-in on hover, fade-up on scroll.
+>   * **Button animations:** hover color transitions, ripple effect on click.
+>   * **Navigation animations:** dropdown fade & slide. my submeny shoukd be animated too  
+>   * **Hamburger animation:**Hamburger Menu (Mobile & Tablet):
+
+Positioned at the top right of the navigation bar.
+
+On click, the three lines animate into an "X" (smooth rotation and scaling).
+
+Menu expands as a full-screen overlay (covering the entire viewport) with a semi-transparent background and a centered navigation list.
+
+The overlay should fade in and slightly zoom in for a premium feel.
+
+Navigation links inside the overlay should animate in staggered (e.g., each one slides up or fades in with a small delay).
+
+Closing the menu reverses the animations smoothly. 
+> * **Layout:**
+>
+>   * Full-width hero section with company name, tagline, and a background image with overlay gradient.
+>   * Content sections with alternating background colors and image/text placement.
+>   * Sticky navigation bar with subtle shadow.
+>   * Footer with 3-column layout.
+> * **Typography:**
+>
+>   * Heading font: bold, modern sans-serif.
+>   * Body font: clean, easy-to-read sans-serif.
+>   * Use font sizes from your given presets (`--small`, `--medium`, `--large`, `--x-large`).
+> * **Responsive Design:**
+>
+>   * Mobile-first approach.
+>   * Collapsible menu on mobile.
+>   * Images & sections should adjust without breaking layout.
+>
+> **Deliverables:**
+>
+> * HTML structure with semantic tags (`header`, `nav`, `main`, `section`, `footer`).
+> * CSS file with variables, animations, transitions, and media queries.
+> *use JavaScript for animations—  
+> * Include hover & active states for all clickable elements.
+
+---
+
+
