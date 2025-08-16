@@ -2,7 +2,7 @@
 
 ## Overview
 
-This is a modern, responsive corporate website for MAFINA B.V., a Rotterdam-based company specializing in terminal operations, energy transition, and international corporate solutions. The website features a premium design with smooth animations, multi-level navigation dropdowns, and full mobile responsiveness including hamburger menu functionality.
+This is a modern, responsive corporate website for MAFINA B.V., a Rotterdam-based company specializing in terminal operations, energy transition, and international corporate solutions. The website features a premium design with smooth animations, hero slider with automatic transitions, multi-level navigation dropdowns, back-to-top button, and full mobile responsiveness including hamburger menu functionality.
 
 ## User Preferences
 
@@ -11,10 +11,12 @@ Preferred communication style: Simple, everyday language.
 ## System Architecture
 
 ### Frontend Architecture
-- **Static HTML/CSS Website**: Pure vanilla HTML5 and CSS3 implementation without frameworks
+- **Static HTML/CSS Website**: Pure vanilla HTML5 and CSS3 implementation with minimal JavaScript
 - **CSS Custom Properties**: Centralized design system using CSS variables for colors, typography, and spacing
 - **Responsive Design**: Mobile-first approach with breakpoints for tablet and desktop views
 - **Animation System**: CSS-based animations for smooth user interactions and transitions
+- **Hero Slider**: Auto-advancing image slider with navigation dots and fade transitions
+- **Interactive Elements**: Back-to-top button with scroll detection and smooth scrolling
 
 ### Design System
 - **Typography**: Inter font family with multiple weights (300-800) for professional appearance
