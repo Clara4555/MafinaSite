@@ -1,0 +1,83 @@
+Here’s a **clear and detailed prompt** you can give to an AI so it generates **HTML and CSS only** for your MAFINA B.V. website with animations, transitions, and an animated back-to-top button:
+
+---
+
+**Prompt:**
+
+Create a **responsive company website** for **MAFINA B.V.** using **HTML and CSS only**. The website should have a professional, modern design with smooth transitions, hover effects, and animations for text, images, and navigation.
+
+**Website Requirements:**
+
+1. **Navigation Menu (Header)**
+
+   * Sticky top navigation bar.
+   * Smooth hover animations for menu items and submenus.
+   * Dropdown submenus for:
+
+     * **About Mafina** → Our Story, What We Do, Our Leadership, Our Shareholders, Our People.
+     * **Our Terminals** → Terminal Network, Customer Service.
+     * **Responsibility** → Health, Safety & Environment, Sustainability.
+     * **Careers** → Matching Ambitions, Join Us.
+   * Hover effects should use colors matching **cyan-blue** (`#0693e3`) with a complementary hover color.
+   * Hamburger menu for mobile view with a slide-down animation.
+
+2. **Hero Section**
+
+   * Full-width hero slider with images.
+   * Smooth fade or slide transitions between images.
+   * Overlay company tagline and a short welcome message with animation (fade-in, slide-up).
+
+3. **Content Sections**
+
+   * **About Mafina**: Brief description and animated section image.
+   * **Our Terminals**: Grid layout with images, hover zoom-in effect.
+   * **Energy Transition**: Section with animated image entrances.
+   * **Responsibility**: Two-column layout with text and animated images.
+   * **Careers**: Highlight job opportunities with hover animation on job cards.
+   * **News**: News articles with image placeholders, hover scale, and shadow animation.
+   * **Contact Us**: Contact details, email addresses, phone number, and addresses.
+
+4. **Footer**
+
+   * Change background color to match the theme.
+   * Smooth hover effects for links.
+   * Include: Legal Disclaimer, Privacy Policy, Cookie Policy.
+   * Copyright notice: `© MAFINA B.V. All Rights Reserved.`
+
+5. **Animations & Transitions**
+
+   * All images fade-in or slide-in when they enter the viewport.
+   * Hover animations on buttons, menu items, and images.
+   * Smooth color transitions for hover states.
+   * Animated "Back to Top" button:
+
+     * Circular button fixed at bottom-right.
+     * Fades in after scrolling down.
+     * Smooth scroll animation to top when clicked.
+
+6. **Color Palette** (use and mix with provided colors):
+
+   * Black: `#000000`
+   * White: `#ffffff`
+   * Cyan-Blue: `#0693e3` (main highlight)
+   * Light Green-Cyan: `#7bdcb5`
+   * Vivid Red: `#cf2e2e`
+
+**Company Information (to include in content):**
+
+* **Name:** MAFINA B.V.
+* **Domain:** [www.mafinabv.com](http://www.mafinabv.com)
+* **Emails:** [terminals@mafinabv.com](mailto:terminals@mafinabv.com), [international@mafinabv.com](mailto:international@mafinabv.com)
+* **Rotterdam Headquarters:** Neckarweg 9, 3198 LJ Europoort, Rotterdam
+* **Address:** Prinses Catharina-Amaliastraat 5, 2496 ZT Den Haag, Netherlands
+* **Phone:** +1 100 444 8819
+
+**Output:**
+
+* Provide clean, semantic **HTML** for structure.
+* Provide **CSS** in a separate style block or file for all styling, transitions, and animations.
+* No JavaScript — all animations should be done with **CSS only**.
+
+---
+
+If you want, I can now **take this prompt and actually produce the HTML + CSS** for you so it’s ready to use. That way, you’ll have the full working code instead of just the prompt. Would you like me to do that?
