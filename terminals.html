@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Terminals - MAFINA B.V. Terminal Network & Services</title>
+    <meta name="description" content="Explore MAFINA B.V.'s state-of-the-art terminal network in Rotterdam and advanced customer service solutions for international trade.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚢</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="logo">MAFINA B.V.</a>
+            </div>
+            
+            <!-- Desktop Navigation -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="about.html" class="nav-link">About <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="about.html#story" class="dropdown-link">Our Story</a></li>
+                        <li><a href="about.html#what-we-do" class="dropdown-link">What We Do</a></li>
+                        <li><a href="about.html#leadership" class="dropdown-link">Our Leadership</a></li>
+                        <li><a href="about.html#shareholders" class="dropdown-link">Our Shareholders</a></li>
+                        <li><a href="about.html#people" class="dropdown-link">Our People</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="terminals.html" class="nav-link active">Our Terminals <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#network" class="dropdown-link">Terminal Network</a></li>
+                        <li><a href="#service" class="dropdown-link">Customer Service</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="energy.html" class="nav-link">Energy Transition</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="responsibility.html" class="nav-link">Responsibility <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="responsibility.html#hse" class="dropdown-link">Health, Safety & Environment</a></li>
+                        <li><a href="responsibility.html#sustainability" class="dropdown-link">Sustainability</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown">
+                    <a href="careers.html" class="nav-link">Careers <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="careers.html#ambitions" class="dropdown-link">Matching Ambitions</a></li>
+                        <li><a href="careers.html#join" class="dropdown-link">Join Us</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a href="news.html" class="nav-link">News</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+            
+            <!-- Mobile Hamburger Menu -->
+            <div class="hamburger">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </div>
+        </nav>
+        
+        <!-- Mobile Overlay Menu -->
+        <div class="mobile-overlay">
+            <ul class="mobile-nav">
+                <li class="mobile-nav-item"><a href="index.html" class="mobile-nav-link">Home</a></li>
+                <li class="mobile-nav-item">
+                    <a href="about.html" class="mobile-nav-link mobile-dropdown-toggle">About <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown">
+                        <li><a href="about.html#story" class="mobile-nav-link">Our Story</a></li>
+                        <li><a href="about.html#what-we-do" class="mobile-nav-link">What We Do</a></li>
+                        <li><a href="about.html#leadership" class="mobile-nav-link">Our Leadership</a></li>
+                        <li><a href="about.html#shareholders" class="mobile-nav-link">Our Shareholders</a></li>
+                        <li><a href="about.html#people" class="mobile-nav-link">Our People</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="terminals.html" class="mobile-nav-link mobile-dropdown-toggle active">Our Terminals <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown">
+                        <li><a href="#network" class="mobile-nav-link">Terminal Network</a></li>
+                        <li><a href="#service" class="mobile-nav-link">Customer Service</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-nav-item"><a href="energy.html" class="mobile-nav-link">Energy Transition</a></li>
+                <li class="mobile-nav-item">
+                    <a href="responsibility.html" class="mobile-nav-link mobile-dropdown-toggle">Responsibility <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown">
+                        <li><a href="responsibility.html#hse" class="mobile-nav-link">Health, Safety & Environment</a></li>
+                        <li><a href="responsibility.html#sustainability" class="mobile-nav-link">Sustainability</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-nav-item">
+                    <a href="careers.html" class="mobile-nav-link mobile-dropdown-toggle">Careers <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown">
+                        <li><a href="careers.html#ambitions" class="mobile-nav-link">Matching Ambitions</a></li>
+                        <li><a href="careers.html#join" class="mobile-nav-link">Join Us</a></li>
+                    </ul>
+                </li>
+                <li class="mobile-nav-item"><a href="news.html" class="mobile-nav-link">News</a></li>
+                <li class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <div class="page-hero-content">
+                    <h1 class="page-title fade-in-up">Our Terminals</h1>
+                    <p class="page-subtitle fade-in-up">State-of-the-art terminal facilities providing comprehensive logistics solutions for international trade in Rotterdam and beyond.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terminal Network Section -->
+        <section class="section" id="network">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title fade-in-up">Terminal Network</h2>
+                    <p class="section-description fade-in-up">Our strategically located terminals offer world-class facilities with cutting-edge technology and efficient cargo handling capabilities.</p>
+                </div>
+                
+                <div class="terminals-grid">
+                    <div class="terminal-card fade-in-up">
+                        <div class="terminal-icon">
+                            <i class="fas fa-ship"></i>
+                        </div>
+                        <h3 class="terminal-title">Europoort Terminal</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-ruler"></i>
+                                <span>1,200m Quay Length</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-water"></i>
+                                <span>18m Water Depth</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-warehouse"></i>
+                                <span>50,000m² Storage</span>
+                            </div>
+                        </div>
+                        <p class="terminal-description">Our flagship facility in Rotterdam's Europoort, handling large-scale container operations with state-of-the-art infrastructure and equipment.</p>
+                        <ul class="terminal-features">
+                            <li><i class="fas fa-check"></i> Deep-water berths for largest vessels</li>
+                            <li><i class="fas fa-check"></i> 24/7 operational capability</li>
+                            <li><i class="fas fa-check"></i> Advanced cargo handling systems</li>
+                            <li><i class="fas fa-check"></i> Rail and road connectivity</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terminal-card fade-in-up">
+                        <div class="terminal-icon">
+                            <i class="fas fa-truck"></i>
+                        </div>
+                        <h3 class="terminal-title">Container Hub</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-boxes"></i>
+                                <span>50,000 TEU Capacity</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-clock"></i>
+                                <span>24/7 Operations</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-route"></i>
+                                <span>Multi-modal Access</span>
+                            </div>
+                        </div>
+                        <p class="terminal-description">Specialized container handling facility with advanced tracking systems and optimized storage solutions for efficient cargo management.</p>
+                        <ul class="terminal-features">
+                            <li><i class="fas fa-check"></i> Real-time container tracking</li>
+                            <li><i class="fas fa-check"></i> Automated storage systems</li>
+                            <li><i class="fas fa-check"></i> Customs clearance services</li>
+                            <li><i class="fas fa-check"></i> Temperature-controlled storage</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="terminal-card fade-in-up">
+                        <div class="terminal-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="terminal-title">Green Terminal</h3>
+                        <div class="terminal-specs">
+                            <div class="spec-item">
+                                <i class="fas fa-solar-panel"></i>
+                                <span>100% Solar Powered</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-recycle"></i>
+                                <span>Zero Waste Operations</span>
+                            </div>
+                            <div class="spec-item">
+                                <i class="fas fa-battery-three-quarters"></i>
+                                <span>Energy Storage</span>
+                            </div>
+                        </div>
+                        <p class="terminal-description">Our sustainable terminal demonstrating environmental leadership with carbon-neutral operations and renewable energy integration.</p>
+                        <ul class="terminal-features">
+                            <li><i class="fas fa-check"></i> 100% renewable energy</li>
+                            <li><i class="fas fa-check"></i> Electric vehicle fleet</li>
+                            <li><i class="fas fa-check"></i> Waste reduction programs</li>
+                            <li><i class="fas fa-check"></i> Environmental monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Service Section -->
+        <section class="section" id="service">
+            <div class="container">
+                <div class="section-content">
+                    <div class="section-text">
+                        <h2 class="section-title fade-in-left">Customer Service Excellence</h2>
+                        <p class="section-description fade-in-left">Our dedicated customer service team provides 24/7 support, ensuring smooth operations and exceptional service quality for all our clients across the global supply chain.</p>
+                        
+                        <div class="service-features">
+                            <div class="feature-grid">
+                                <div class="feature-item fade-in-left">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-headset"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <h4>24/7 Support</h4>
+                                        <p>Round-the-clock customer support with multilingual assistance for global operations.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="feature-item fade-in-left">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <h4>Real-time Tracking</h4>
+                                        <p>Advanced tracking systems providing real-time visibility of cargo and vessel movements.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="feature-item fade-in-left">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-file-alt"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <h4>Documentation Services</h4>
+                                        <p>Complete documentation handling and customs clearance services for seamless trade.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="feature-item fade-in-left">
+                                    <div class="feature-icon">
+                                        <i class="fas fa-shield-check"></i>
+                                    </div>
+                                    <div class="feature-content">
+                                        <h4>Security Compliance</h4>
+                                        <p>Full compliance with international security standards and regulatory requirements.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="service-stats fade-in-left">
+                            <div class="stat-row">
+                                <div class="stat-item">
+                                    <span class="stat-number">99.8%</span>
+                                    <span class="stat-label">Uptime Reliability</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">&lt;15min</span>
+                                    <span class="stat-label">Average Response Time</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">98%</span>
+                                    <span class="stat-label">Customer Satisfaction</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section-image">
+                        <div class="image-placeholder zoom-in-hover">
+                            <i class="fas fa-users" style="font-size: 3rem; color: var(--vivid-cyan-blue);"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section class="section">
+            <div class="container">
+                <div class="section-content reverse">
+                    <div class="section-image">
+                        <div class="image-placeholder zoom-in-hover">
+                            <i class="fas fa-microchip" style="font-size: 3rem; color: var(--vivid-purple);"></i>
+                        </div>
+                    </div>
+                    <div class="section-text">
+                        <h2 class="section-title fade-in-right">Advanced Technology</h2>
+                        <p class="section-description fade-in-right">Leveraging cutting-edge technology to optimize terminal operations, enhance efficiency, and provide superior service quality to our customers worldwide.</p>
+                        
+                        <div class="tech-features">
+                            <div class="tech-item fade-in-right">
+                                <i class="fas fa-robot"></i>
+                                <div>
+                                    <h4>Automated Systems</h4>
+                                    <p>Fully automated cargo handling with AI-powered optimization algorithms</p>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-item fade-in-right">
+                                <i class="fas fa-satellite"></i>
+                                <div>
+                                    <h4>IoT Monitoring</h4>
+                                    <p>Internet of Things sensors for real-time equipment and cargo monitoring</p>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-item fade-in-right">
+                                <i class="fas fa-cloud"></i>
+                                <div>
+                                    <h4>Cloud Integration</h4>
+                                    <p>Cloud-based systems for seamless data sharing and collaboration</p>
+                                </div>
+                            </div>
+                            
+                            <div class="tech-item fade-in-right">
+                                <i class="fas fa-mobile-alt"></i>
+                                <div>
+                                    <h4>Mobile Solutions</h4>
+                                    <p>Mobile applications for on-the-go access to terminal information and services</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Company Information -->
+                <div class="footer-column">
+                    <h3 class="footer-title">MAFINA B.V.</h3>
+                    <p class="footer-description">Leading corporate solutions provider based in Rotterdam, Netherlands.</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Neckarweg 9, 3198 LJ<br>Europoort, Rotterdam</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 100 444 8819</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>terminals@mafinabv.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="terminals.html" class="footer-link">Our Terminals</a></li>
+                        <li><a href="energy.html" class="footer-link">Energy Transition</a></li>
+                        <li><a href="responsibility.html" class="footer-link">Responsibility</a></li>
+                        <li><a href="careers.html" class="footer-link">Careers</a></li>
+                        <li><a href="news.html" class="footer-link">News</a></li>
+                    </ul>
+                </div>
+
+                <!-- Additional Office -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Den Haag Office</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Prinses Catharina-Amaliastraat 5<br>2496 ZT Den Haag, Netherlands</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>international@mafinabv.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>www.mafinabv.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2025 MAFINA B.V. All rights reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#" class="legal-link">Legal Disclaimer</a>
+                    <a href="#" class="legal-link">Privacy Policy</a>
+                    <a href="#" class="legal-link">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Hamburger menu functionality
+        const hamburger = document.querySelector('.hamburger');
+        const mobileOverlay = document.querySelector('.mobile-overlay');
+        const body = document.body;
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileOverlay.classList.toggle('active');
+            body.classList.toggle('menu-open');
+        });
+
+        // Mobile dropdown functionality
+        const mobileDropdownToggles = document.querySelectorAll('.mobile-dropdown-toggle');
+        
+        mobileDropdownToggles.forEach(toggle => {
+            toggle.addEventListener('click', (e) => {
+                e.preventDefault();
+                const dropdown = toggle.nextElementSibling;
+                const isOpen = dropdown.classList.contains('active');
+                
+                // Close all other dropdowns
+                document.querySelectorAll('.mobile-dropdown.active').forEach(d => {
+                    if (d !== dropdown) {
+                        d.classList.remove('active');
+                        d.previousElementSibling.classList.remove('active');
+                    }
+                });
+                
+                // Toggle current dropdown
+                dropdown.classList.toggle('active');
+                toggle.classList.toggle('active');
+            });
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated elements
+        document.querySelectorAll('.fade-in-up, .fade-in-left, .fade-in-right, .zoom-in, .zoom-in-hover').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Back to top button functionality
+        const backToTopButton = document.getElementById('backToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('visible');
+            } else {
+                backToTopButton.classList.remove('visible');
+            }
+        });
+
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+</html>
